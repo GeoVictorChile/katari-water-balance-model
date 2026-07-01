@@ -1,0 +1,24 @@
+Raster to determine Spatial properties (X and Y): Area de estudio Katari 1000x1000
+Include Urban Zone variables in the dataset OK
+Time interval: Daily
+
+00 01 01 2022
+00 01 01 2023
+
+Variable introduction and spatial interpolation
+Prec -> IDW P:10 & s:0.2
+PET -> IDW P:10 & s:0.2
+
+Soil Water Reserve Calculation
+File Path: FC_PWP_RRT 1000x1000
+FC Band: 1 PWP Band: 2 RRT Band: 3
+
+Inf Calculation
+Curve number source table: Tabla CN_Katari
+Cn parameters source (raster): LU_HSG_HC 1000x1000
+Lu Band: 1  HSG Band: 2  HC Band: 3
+
+
+Landa: 0.05
+-----------------------------------------------------
+Lat: -16°
